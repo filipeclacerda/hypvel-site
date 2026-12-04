@@ -15,6 +15,13 @@ Landing page da hypvel em `https://hypvel.com`: site estático (HTML, CSS e JS p
 - **Sem formulário, cookie, analytics ou script de terceiros.** O contato é por `mailto:`. Se isso mudar, a página passa a coletar dado pessoal e precisa de aviso de privacidade.
 - Não invente número, depoimento, selo ou promessa de SLA. O suporte contratual é remoto, em dias úteis, das 9h às 18h.
 
+## Temas claro e escuro
+
+- A página segue o tema do sistema de quem visita, e o botão do menu troca na mão; a escolha fica em `localStorage` (chave `tema`), sem cookie. `theme.js` carrega no `<head>` para o tema certo aparecer já na primeira pintura.
+- Toda cor nova vira variável em `:root` com `light-dark(claro, escuro)`. Cor fixa só quando serve aos dois temas.
+- Imagem que só funciona num dos fundos (como o logo do HypeBot) tem as duas versões, com as classes `only-light` e `only-dark`.
+- Revise os dois temas no navegador antes de publicar.
+
 ## Trabalho
 
 - `npm ci` e `npm run check` antes de cada commit. `npm run format` corrige a formatação.

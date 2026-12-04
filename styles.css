@@ -13,28 +13,93 @@
 }
 
 :root {
-  --bg: #07080c;
-  --surface: #0e1017;
-  --surface-2: #141721;
-  --surface-3: #1b1f2c;
-  --line: #1e2433;
-  --line-2: #2a3042;
-  --text: #eceef3;
-  --muted: #a1a7b8;
-  --dim: #6f768a;
-  --accent: #8f7dff;
-  --accent-2: #6b52ff;
-  --accent-ring: #cdc4ff;
-  --accent-deep: #2f1cb8;
-  --on-accent: #0b0820;
-  --a: #8f7dff;
-  --b: #4fc3a1;
-  --c: #f0a24b;
-  --pink: #f06bb8;
+  color-scheme: light dark;
+
+  /* Base: light-dark(claro, escuro) */
+  --bg: light-dark(#f6f6fb, #07080c);
+  --surface: light-dark(#ffffff, #0e1017);
+  --surface-2: light-dark(#f4f4f9, #141721);
+  --surface-3: light-dark(#ececf5, #1b1f2c);
+  --line: light-dark(#e2e2ed, #1e2433);
+  --line-2: light-dark(#d0d0e0, #2a3042);
+  --text: light-dark(#12131a, #eceef3);
+  --muted: light-dark(#4d5264, #a1a7b8);
+  --dim: light-dark(#666b7e, #6f768a);
+  --accent: light-dark(#6246f5, #8f7dff);
+  --accent-2: light-dark(#5236e6, #6b52ff);
+  --accent-ring: light-dark(#4a30d6, #cdc4ff);
+  --accent-hover: light-dark(#5236e6, #a596ff);
+  --button-ring: light-dark(#4a30d6, #cdc4ff);
+  --on-accent: light-dark(#ffffff, #0b0820);
+  --a: light-dark(#6246f5, #8f7dff);
+  --b: light-dark(#249a79, #4fc3a1);
+  --c: light-dark(#d07a1e, #f0a24b);
+
+  /* Vidro do menu e etiquetas */
+  --nav-bg: light-dark(rgb(255 255 255 / 82%), rgb(7 8 12 / 88%));
+  --nav-menu-bg: light-dark(rgb(255 255 255 / 97%), rgb(7 8 12 / 96%));
+  --chip-bg: light-dark(rgb(255 255 255 / 75%), rgb(14 16 23 / 70%));
+
+  /* Degradês do topo, das ilustrações e do fechamento */
+  --hero-glow: light-dark(rgb(107 82 255 / 22%), rgb(107 82 255 / 60%));
+  --hero-1: light-dark(#efecff, #110c38);
+  --hero-2: light-dark(#ddd5ff, #24188a);
+  --hero-3: light-dark(#f1eeff, #120d3c);
+  --shot-glow: light-dark(rgb(107 82 255 / 20%), rgb(107 82 255 / 50%));
+  --shot-1: light-dark(#f8f7ff, #0b0d14);
+  --shot-2: light-dark(#e9e4ff, #120e35);
+  --close-glow: light-dark(rgb(120 90 255 / 30%), rgb(120 90 255 / 70%));
+  --close-1: light-dark(#ece7ff, #140f45);
+  --close-2: light-dark(#c8bbff, #3a24c9);
+
+  /* Tela ilustrativa do HypeChat */
+  --app-border: light-dark(#dcdcea, #2b2f45);
+  --app-bg: light-dark(#ffffff, #0b0d13);
+  --app-bar: light-dark(#f4f4f9, #10131b);
+  --app-dot: light-dark(#d6d6e4, #2a2f40);
+  --app-url: light-dark(#e9e9f2, #171b26);
+  --app-side: light-dark(#f8f8fc, #0d0f16);
+  --app-row-line: light-dark(#efeff5, #141824);
+  --app-row-active: light-dark(#f2efff, #141826);
+  --app-halo: light-dark(rgb(98 70 245 / 6%), rgb(255 255 255 / 3%));
+  --app-shadow: light-dark(rgb(60 40 160 / 22%), rgb(20 10 90 / 70%));
+  --card-shadow: light-dark(rgb(40 30 120 / 14%), rgb(0 0 0 / 45%));
+  --tag-a: light-dark(#4a30d6, #c3b9ff);
+  --tag-b: light-dark(#1d7a5f, #8fe0c6);
+  --tag-c: light-dark(#97570f, #f5c58f);
+  --bot-bg: light-dark(#ece8ff, #2c2273);
+  --bot-text: light-dark(#2a1d8f, #e6e1ff);
+  --out-bg: light-dark(#6246f5, #e9e6ff);
+  --out-text: light-dark(#ffffff, #14112e);
+  --handoff-line: light-dark(#cbc1ff, #3a3460);
+  --handoff-text: light-dark(#4a30d6, #b7abff);
+
+  /* Cards em destaque (plano do HypeChat e case) */
+  --feat-1: light-dark(#f4f1ff, #1b1a3f);
+  --feat-2: light-dark(#ebe6ff, #141433);
+  --feat-ring: light-dark(#d9d0ff, #3a3086);
+  --feat-muted: light-dark(#463f6e, #c6c3e3);
+  --feat-text: light-dark(#2a1d8f, #ded8ff);
+  --feat-line: light-dark(rgb(74 48 214 / 16%), rgb(205 196 255 / 15%));
+  --feat-chip: light-dark(rgb(74 48 214 / 8%), rgb(205 196 255 / 10%));
+  --list-text: light-dark(#343a4c, #c9ccd8);
+
+  /* Rodapé */
+  --footer-bg: light-dark(#ffffff, #050609);
+  --footer-line: light-dark(rgb(20 20 60 / 8%), rgb(255 255 255 / 6%));
+
   --font:
     "Geist", -apple-system, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial,
     sans-serif;
   --mono: "Geist Mono", ui-monospace, "SF Mono", Consolas, monospace;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
 }
 
 *,
@@ -124,7 +189,7 @@ a {
   padding: 10px 22px;
   border-radius: 14px;
   background: var(--accent);
-  box-shadow: inset 0 0 0 1px var(--accent-ring);
+  box-shadow: inset 0 0 0 1px var(--button-ring);
   color: var(--on-accent);
   font-size: 1.05rem;
   font-weight: 500;
@@ -135,7 +200,7 @@ a {
 }
 
 .button:hover {
-  background: #a596ff;
+  background: var(--accent-hover);
 }
 
 .button:active {
@@ -187,12 +252,12 @@ a {
   display: flex;
   align-items: center;
   gap: 28px;
-  width: min(100%, 660px);
+  width: min(100%, 720px);
   white-space: nowrap;
   padding: 8px 8px 8px 22px;
   border: 1px solid var(--line);
   border-radius: 16px;
-  background: rgb(7 8 12 / 88%);
+  background: var(--nav-bg);
   backdrop-filter: blur(12px);
   pointer-events: auto;
 }
@@ -219,6 +284,54 @@ a {
 
 .nav-links a:hover {
   color: var(--text);
+}
+
+.theme-toggle {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  background: var(--surface-3);
+  color: var(--text);
+}
+
+.theme-toggle svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* Conteúdo que só aparece num dos temas */
+
+.only-light {
+  display: none;
+}
+
+:root[data-theme="light"] .only-light {
+  display: block;
+}
+
+:root[data-theme="light"] .only-dark {
+  display: none;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) .only-light {
+    display: block;
+  }
+
+  :root:not([data-theme]) .only-dark {
+    display: none;
+  }
 }
 
 .nav-toggle {
@@ -279,14 +392,14 @@ a {
 .hero {
   padding: 200px 28px 40px;
   background:
-    radial-gradient(60% 32% at 50% 72%, rgb(107 82 255 / 60%), transparent 75%),
+    radial-gradient(60% 32% at 50% 72%, var(--hero-glow), transparent 75%),
     linear-gradient(
       180deg,
       var(--bg) 0%,
       var(--bg) 28%,
-      #110c38 50%,
-      #24188a 70%,
-      #120d3c 86%,
+      var(--hero-1) 50%,
+      var(--hero-2) 70%,
+      var(--hero-3) 86%,
       var(--bg) 100%
     );
 }
@@ -321,7 +434,7 @@ a {
   padding: 5px 14px 5px 6px;
   border: 1px solid var(--line-2);
   border-radius: 999px;
-  background: rgb(14 16 23 / 70%);
+  background: var(--chip-bg);
   color: var(--muted);
   font-size: 0.9rem;
 }
@@ -368,12 +481,12 @@ a {
 
 .app {
   overflow: hidden;
-  border: 1px solid #2b2f45;
+  border: 1px solid var(--app-border);
   border-radius: 14px;
-  background: #0b0d13;
+  background: var(--app-bg);
   box-shadow:
-    0 0 0 6px rgb(255 255 255 / 3%),
-    0 40px 120px -20px rgb(20 10 90 / 70%);
+    0 0 0 6px var(--app-halo),
+    0 40px 120px -20px var(--app-shadow);
   font-size: 13px;
   line-height: 1.4;
   user-select: none;
@@ -385,7 +498,7 @@ a {
   gap: 14px;
   padding: 10px 14px;
   border-bottom: 1px solid var(--line);
-  background: #10131b;
+  background: var(--app-bar);
 }
 
 .app-dots {
@@ -397,7 +510,7 @@ a {
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background: #2a2f40;
+  background: var(--app-dot);
 }
 
 .app-url {
@@ -405,7 +518,7 @@ a {
   margin-inline: auto;
   padding: 4px 12px;
   border-radius: 8px;
-  background: #171b26;
+  background: var(--app-url);
   color: var(--muted);
   font-family: var(--mono);
   font-size: 11.5px;
@@ -440,7 +553,7 @@ a {
   gap: 2px;
   padding: 14px 10px;
   border-right: 1px solid var(--line);
-  background: #0d0f16;
+  background: var(--app-side);
 }
 
 .side-brand {
@@ -524,11 +637,11 @@ a {
   display: flex;
   gap: 10px;
   padding: 12px 14px;
-  border-bottom: 1px solid #141824;
+  border-bottom: 1px solid var(--app-row-line);
 }
 
 .convo.is-active {
-  background: #141826;
+  background: var(--app-row-active);
   box-shadow: inset 2px 0 0 var(--accent);
 }
 
@@ -593,17 +706,17 @@ a {
 
 .tag-a {
   background: rgb(143 125 255 / 16%);
-  color: #c3b9ff;
+  color: var(--tag-a);
 }
 
 .tag-b {
   background: rgb(79 195 161 / 14%);
-  color: #8fe0c6;
+  color: var(--tag-b);
 }
 
 .tag-c {
   background: rgb(240 162 75 / 14%);
-  color: #f5c58f;
+  color: var(--tag-c);
 }
 
 .app-chat {
@@ -673,24 +786,24 @@ a {
 .bubble.bot {
   align-self: flex-end;
   border-bottom-right-radius: 4px;
-  background: #2c2273;
-  color: #e6e1ff;
+  background: var(--bot-bg);
+  color: var(--bot-text);
 }
 
 .bubble.out {
   align-self: flex-end;
   border-bottom-right-radius: 4px;
-  background: #e9e6ff;
-  color: #14112e;
+  background: var(--out-bg);
+  color: var(--out-text);
 }
 
 .handoff {
   align-self: center;
   margin: 4px 0;
   padding: 3px 10px;
-  border: 1px dashed #3a3460;
+  border: 1px dashed var(--handoff-line);
   border-radius: 999px;
-  color: #b7abff;
+  color: var(--handoff-text);
   font-family: var(--mono);
   font-size: 10.5px;
 }
@@ -935,12 +1048,8 @@ video {
   padding: 28px;
   border-radius: 12px;
   background:
-    radial-gradient(
-      80% 90% at 50% 110%,
-      rgb(107 82 255 / 50%),
-      transparent 70%
-    ),
-    linear-gradient(180deg, #0b0d14, #120e35);
+    radial-gradient(80% 90% at 50% 110%, var(--shot-glow), transparent 70%),
+    linear-gradient(180deg, var(--shot-1), var(--shot-2));
   font-size: 13px;
   user-select: none;
 }
@@ -951,10 +1060,10 @@ video {
   gap: 4px;
   width: min(100%, 300px);
   padding: 12px;
-  border: 1px solid #2b2f45;
+  border: 1px solid var(--app-border);
   border-radius: 12px;
-  background: #0d0f16;
-  box-shadow: 0 20px 50px rgb(0 0 0 / 45%);
+  background: var(--app-bg);
+  box-shadow: 0 20px 50px var(--card-shadow);
 }
 
 .mini-title {
@@ -1007,9 +1116,9 @@ video {
 .queues .transfer {
   justify-content: center;
   margin-top: 6px;
-  border: 1px solid #3a3460;
+  border: 1px solid var(--handoff-line);
   background: rgb(143 125 255 / 12%);
-  color: #c3b9ff;
+  color: var(--tag-a);
 }
 
 .panel-wide {
@@ -1097,7 +1206,7 @@ video {
 }
 
 .bot-shot video {
-  box-shadow: 0 20px 50px rgb(0 0 0 / 45%);
+  box-shadow: 0 20px 50px var(--card-shadow);
 }
 
 /* Sob medida */
@@ -1149,9 +1258,9 @@ video {
   align-items: flex-start;
   padding: 28px;
   border-radius: 16px;
-  background: linear-gradient(180deg, #1b1a3f, #141433);
+  background: linear-gradient(180deg, var(--feat-1), var(--feat-2));
   box-shadow:
-    inset 0 0 0 3px #3a3086,
+    inset 0 0 0 3px var(--feat-ring),
     0 0 0 1px var(--accent-2);
 }
 
@@ -1163,7 +1272,7 @@ video {
 
 .case > p:not(.case-label) {
   margin-top: 14px;
-  color: #c6c3e3;
+  color: var(--feat-muted);
 }
 
 .case-tags {
@@ -1172,15 +1281,15 @@ video {
   gap: 8px;
   margin: 22px 0 32px;
   padding: 18px 0 0;
-  border-top: 1px solid rgb(205 196 255 / 15%);
+  border-top: 1px solid var(--feat-line);
   list-style: none;
 }
 
 .case-tags li {
   padding: 3px 10px;
   border-radius: 8px;
-  background: rgb(205 196 255 / 10%);
-  color: #ded8ff;
+  background: var(--feat-chip);
+  color: var(--feat-text);
   font-size: 0.85rem;
 }
 
@@ -1208,9 +1317,9 @@ video {
 
 .plan-featured {
   border-color: transparent;
-  background: linear-gradient(180deg, #1b1a3f, #141433);
+  background: linear-gradient(180deg, var(--feat-1), var(--feat-2));
   box-shadow:
-    inset 0 0 0 3px #3a3086,
+    inset 0 0 0 3px var(--feat-ring),
     0 0 0 1px var(--accent-2);
 }
 
@@ -1263,7 +1372,7 @@ video {
 }
 
 .plan-featured .plan-desc {
-  border-color: rgb(205 196 255 / 15%);
+  border-color: var(--feat-line);
 }
 
 .plan-list {
@@ -1278,7 +1387,7 @@ video {
 .plan-list li {
   position: relative;
   padding-left: 18px;
-  color: #c9ccd8;
+  color: var(--list-text);
 }
 
 .plan-list li::before {
@@ -1357,12 +1466,13 @@ video {
   margin-top: 150px;
   padding: 150px 28px 60px;
   background:
-    radial-gradient(
-      80% 60% at 50% 100%,
-      rgb(120 90 255 / 70%),
-      transparent 75%
-    ),
-    linear-gradient(180deg, var(--bg) 0%, #140f45 55%, #3a24c9 100%);
+    radial-gradient(80% 60% at 50% 100%, var(--close-glow), transparent 75%),
+    linear-gradient(
+      180deg,
+      var(--bg) 0%,
+      var(--close-1) 55%,
+      var(--close-2) 100%
+    );
   text-align: center;
 }
 
@@ -1386,9 +1496,9 @@ video {
   width: min(100%, 1040px);
   margin-top: 110px;
   padding: 40px;
-  border: 1px solid rgb(255 255 255 / 6%);
+  border: 1px solid var(--footer-line);
   border-radius: 22px;
-  background: #050609;
+  background: var(--footer-bg);
   text-align: left;
 }
 
@@ -1457,7 +1567,7 @@ video {
     padding-left: 18px;
   }
 
-  .nav-cta {
+  .theme-toggle {
     margin-left: auto;
   }
 
@@ -1476,7 +1586,7 @@ video {
     padding: 8px;
     border: 1px solid var(--line);
     border-radius: 16px;
-    background: rgb(7 8 12 / 96%);
+    background: var(--nav-menu-bg);
   }
 
   .nav-links.is-open {
@@ -1548,10 +1658,6 @@ video {
 @media (width <= 400px) {
   .nav-cta {
     display: none;
-  }
-
-  .nav-toggle {
-    margin-left: auto;
   }
 
   .footer {

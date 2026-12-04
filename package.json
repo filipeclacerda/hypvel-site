@@ -9,7 +9,7 @@
     "format": "prettier --write .",
     "lint:html": "html-validate index.html",
     "lint:css": "stylelint styles.css",
-    "lint:js": "eslint script.js",
+    "lint:js": "eslint script.js theme.js",
     "check": "npm run format:check && npm run lint:html && npm run lint:css && npm run lint:js"
   },
   "devDependencies": {
