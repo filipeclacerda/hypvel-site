@@ -36,7 +36,7 @@ if (year) year.textContent = String(new Date().getFullYear());
 // Contato por WhatsApp. Quem chega pelo link de um comercial
 // (hypvel.com/?ref=codigo) fala com ele por 30 dias; os demais, com o
 // número padrão. Sem número, os botões continuam no e-mail.
-const WHATS_PADRAO = null;
+const WHATS_PADRAO = "553291089365";
 const INDICACOES = {
   erthal: { nome: "Erthal", whatsapp: "5521991229957" },
 };
