@@ -8,6 +8,9 @@ export default [
         document: "readonly",
         window: "readonly",
         matchMedia: "readonly",
+        location: "readonly",
+        localStorage: "readonly",
+        URLSearchParams: "readonly",
       },
     },
     rules: {

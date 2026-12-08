@@ -123,6 +123,7 @@
             <a
               class="button"
               href="mailto:contato@hypvel.com?subject=Quero%20conhecer%20o%20HypeChat"
+              data-whats="Quero conhecer o HypeChat."
               >Quero conhecer</a
             >
             <a class="button button-ghost" href="#hypechat"
@@ -483,6 +484,7 @@
             <a
               class="button"
               href="mailto:contato@hypvel.com?subject=Quero%20conhecer%20o%20HypeChat"
+              data-whats="Quero conhecer o HypeChat."
               >Quero conhecer</a
             >
           </article>
@@ -510,6 +512,7 @@
             <a
               class="button button-ghost"
               href="mailto:contato@hypvel.com?subject=Quero%20conhecer%20o%20HypeBot"
+              data-whats="Quero conhecer o HypeBot."
               >Quero conhecer</a
             >
           </article>
@@ -532,6 +535,7 @@
             <a
               class="button button-ghost"
               href="mailto:contato@hypvel.com?subject=Projeto%20sob%20medida"
+              data-whats="Quero conversar sobre um projeto sob medida."
               >Conte o seu projeto</a
             >
           </article>
@@ -576,6 +580,7 @@
             <a
               class="button"
               href="mailto:contato@hypvel.com?subject=Quero%20conhecer%20o%20HypeBot"
+              data-whats="Quero conhecer o HypeBot."
               >Quero conhecer</a
             >
           </div>
@@ -722,9 +727,19 @@
           Conte como a sua empresa atende hoje. A gente responde com uma
           proposta para o seu caso.
         </p>
-        <a class="button" href="mailto:contato@hypvel.com"
-          >contato@hypvel.com</a
-        >
+        <div class="closing-actions">
+          <a
+            class="button"
+            href="https://wa.me/"
+            hidden
+            data-whats-number
+            data-whats="Quero falar sobre o atendimento da minha empresa."
+            >WhatsApp</a
+          >
+          <a class="button" href="mailto:contato@hypvel.com" data-email-cta
+            >contato@hypvel.com</a
+          >
+        </div>
 
         <footer class="footer">
           <div class="footer-brand">
@@ -739,6 +754,9 @@
             <a href="#perguntas">Perguntas</a>
           </nav>
           <nav class="footer-links" aria-label="Contato">
+            <a href="https://wa.me/" hidden data-whats-number data-whats=""
+              >WhatsApp</a
+            >
             <a href="mailto:contato@hypvel.com">contato@hypvel.com</a>
           </nav>
           <p class="footer-copy">© <span data-year>2026</span> hypvel</p>

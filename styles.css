@@ -1531,6 +1531,17 @@ video {
   color: var(--muted);
 }
 
+.closing-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.button[hidden] {
+  display: none;
+}
+
 .footer {
   display: grid;
   grid-template-columns: 1.4fr 1fr 1fr;

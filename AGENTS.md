@@ -12,11 +12,12 @@ Landing page da hypvel em `https://hypvel.com`: site estático (HTML, CSS e JS p
 - **Clientes** só aparecem, por nome ou logo, com o ok do Filipe. Hoje estão na faixa do topo o Acolher Mais e o Crematório e Cemitério da Penitência. Os logos ficam em `assets/clientes/`, com uma versão para cada tema (o sufixo `-escuro` é a de fundo escuro); não altere cor nem forma além do necessário para o contraste.
 - **Vídeos** (`assets/video/`): versões de 720p, com `faststart`, dos anúncios do HypeChat e do HypeBot, com capa em JPG e carregadas só no play (`preload="none"`). Usam dados fictícios e assim devem continuar. Trocou o vídeo na origem, gere de novo o 720p e a capa.
 - **Nenhum preço na página.** Os planos mostram HypeChat "sob proposta", HypeBot "sob proposta" e Sob medida "sob orçamento" até o Filipe mudar isso.
-- **Sem formulário, cookie, analytics ou script de terceiros.** O contato é por `mailto:`. Se isso mudar, a página passa a coletar dado pessoal e precisa de aviso de privacidade.
+- **Sem formulário, cookie, analytics ou script de terceiros.** O contato é por `mailto:` e por link do WhatsApp (`wa.me`), que só abre a conversa no aparelho de quem visita. Se isso mudar, a página passa a coletar dado pessoal e precisa de aviso de privacidade.
 - Não invente número, depoimento, selo ou promessa de SLA. O suporte contratual é remoto, em dias úteis, das 9h às 18h.
 
 ## Temas claro e escuro
 
+- **WhatsApp e link de comercial.** Os botões com `data-whats` viram links `wa.me` com a mensagem "Olá! Vim pelo site da hypvel." mais o assunto do botão. O número vem de `script.js`: `WHATS_PADRAO` para quem entra direto e `INDICACOES` para quem chega por `hypvel.com/?ref=<código>`; nesse caso a mensagem leva "(indicação: Nome)" e a indicação fica 30 dias em `localStorage` (chave `indicacao`). Sem número, os botões continuam no e-mail. Comercial novo só entra com o ok do Filipe; condições de comissão não se escrevem aqui.
 - A página segue o tema do sistema de quem visita, e o botão do menu troca na mão; a escolha fica em `localStorage` (chave `tema`), sem cookie. `theme.js` carrega no `<head>` para o tema certo aparecer já na primeira pintura.
 - Toda cor nova vira variável em `:root` com `light-dark(claro, escuro)`. Cor fixa só quando serve aos dois temas.
 - Imagem que só funciona num dos fundos (como o logo do HypeBot) tem as duas versões, com as classes `only-light` e `only-dark`.
