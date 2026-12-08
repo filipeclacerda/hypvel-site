@@ -865,6 +865,48 @@ a {
   background: var(--accent);
 }
 
+/* Clientes */
+
+.clients {
+  padding: 110px 0 40px;
+  text-align: center;
+}
+
+.clients > p {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.client-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.client-row li {
+  display: grid;
+  place-items: center;
+  min-width: 220px;
+  height: 96px;
+  padding: 0 32px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--chip-bg);
+}
+
+.client-row img {
+  width: auto;
+  height: 56px;
+}
+
+.client-row img[src*="penitencia"] {
+  height: 40px;
+}
+
 /* Seções */
 
 .section {
