@@ -1,6 +1,10 @@
 # AGENTS.md — hypvel-site
 
-Landing page da hypvel em `https://hypvel.com`: site estático (HTML, CSS e JS puro), publicado no GitHub Pages pelo workflow `.github/workflows/pages.yml` a cada push na `main`. O contexto da empresa fica na pasta `hypvel/` (`AGENTS.md` e `docs/`).
+Landing page da hypvel em `https://hypvel.com`: site estático (HTML, CSS e JS puro), publicado no GitHub Pages pelo workflow `.github/workflows/pages.yml` a cada push na `main`. Vale para qualquer agente (Claude Code, Codex, grokbot). Fale em português, de forma objetiva.
+
+**Antes de começar**, leia o `AGENTS.md` do repositório de contexto (`filipeclacerda/hypvel-contexto`; `../hypvel` no PC, `../hypvel-contexto` no Mac): regras gerais, limites do agente e o que precisa de autorização. O que a página diz sobre cada produto tem de bater com o documento dono no contexto: `docs/whats-ops.md` (HypeChat), `docs/hypvel-bot.md` (HypeBot) e `docs/empresa.md` (dados da empresa). Se o contexto não estiver ao lado, avise o Filipe antes de mudar texto sobre produto ou cliente.
+
+Este repositório é **público**: tudo o que entra no Git, inclusive o histórico, qualquer pessoa vê.
 
 ## Regras de conteúdo
 
